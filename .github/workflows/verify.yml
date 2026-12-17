@@ -1,0 +1,44 @@
+name: Verify RC car
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  firmware:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify drive logic and replay
+        run: |
+          g++ -std=c++11 -Wall -Wextra -Werror -fsanitize=undefined tests/test_drive.cpp -o /tmp/control
+          /tmp/control
+          g++ -std=c++11 -Wall -Wextra -Werror tests/replay.cpp -o /tmp/replay
+          /tmp/replay > /tmp/simulated.csv
+          diff -u tests/simulated.csv /tmp/simulated.csv
+      - name: Build Nano firmware and diagnostics
+        run: |
+          python -m pip install platformio
+          pio run -e monitor -e drive -e radio_test -e wheel_test
+  android:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Send Java frames through the C++ parser
+        run: |
+          javac -d /tmp/rc-java android/Frames.java tests/FrameTest.java
+          g++ -std=c++11 -Wall -Wextra -Werror tests/crosscheck.cpp -o /tmp/crosscheck
+          java -cp /tmp/rc-java org.example.rc4wd.FrameTest | /tmp/crosscheck
+      - name: Compile and check the Android app
+        run: bash android/build.sh
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'push'
+        with:
+          name: RC4WD-Android-debug
+          path: android/build/RC4WD-debug.apk
+          retention-days: 14
