@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="678" viewBox="0 0 1180 678"><title>RC car logic and motor harness</title><rect width="100%" height="100%" rx="18" fill="#f4f6f7"/><g font-family="Arial, sans-serif" fill="#162d3e">
+<text x="32" y="46" fill="#162d3e" font-size="29" font-weight="700" text-anchor="start">4WD   /   Reference wiring</text>
+<text x="1140" y="44" fill="#296c75" font-size="16" font-weight="700" text-anchor="end">NANO    +    L298N</text>
+<text x="32" y="82" fill="#162d3e" font-size="19" font-weight="400" text-anchor="start">One-way Bluetooth serial · Two independent H-bridges · Four brushed motors</text>
+<rect x="32" y="121" width="206" height="140" rx="10" fill="#ffffff" stroke="#ced9df" stroke-width="1.5"/>
+<text x="50" y="157" fill="#162d3e" font-size="21" font-weight="700" text-anchor="start">HC-05 / HC-06</text>
+<rect x="302" y="121" width="248" height="304" rx="10" fill="#ffffff" stroke="#ced9df" stroke-width="1.5"/>
+<text x="320" y="157" fill="#162d3e" font-size="21" font-weight="700" text-anchor="start">Arduino Nano</text>
+<rect x="688" y="121" width="212" height="304" rx="10" fill="#ffffff" stroke="#ced9df" stroke-width="1.5"/>
+<text x="706" y="157" fill="#162d3e" font-size="21" font-weight="700" text-anchor="start">L298N module</text>
+<path d="M238 202 H302" fill="none" stroke="#2a7a87" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="218" y="208" fill="#162d3e" font-size="17" font-weight="400" text-anchor="end">TXD</text>
+<text x="321" y="208" fill="#162d3e" font-size="17" font-weight="400" text-anchor="start">D2 RX</text>
+<text x="51" y="239" fill="#446577" font-size="16" font-weight="400" text-anchor="start">RXD open</text>
+<text x="321" y="241" fill="#446577" font-size="16" font-weight="400" text-anchor="start">D3 unused</text>
+<text x="321" y="352" fill="#162d3e" font-size="17" font-weight="700" text-anchor="start">USB serial</text>
+<text x="321" y="378" fill="#162d3e" font-size="16" font-weight="400" text-anchor="start">115200 baud</text>
+<text x="529" y="206" fill="#227384" font-size="17" font-weight="700" text-anchor="end">D9</text>
+<text x="706" y="206" fill="#227384" font-size="17" font-weight="700" text-anchor="start">ENA</text>
+<path d="M550 200 H688" fill="none" stroke="#227384" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="618" y="191" fill="#227384" font-size="13" font-weight="700" text-anchor="middle">PWM</text>
+<text x="529" y="244" fill="#227384" font-size="17" font-weight="700" text-anchor="end">D4</text>
+<text x="706" y="244" fill="#227384" font-size="17" font-weight="700" text-anchor="start">IN1</text>
+<path d="M550 238 H688" fill="none" stroke="#227384" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="529" y="282" fill="#227384" font-size="17" font-weight="700" text-anchor="end">D5</text>
+<text x="706" y="282" fill="#227384" font-size="17" font-weight="700" text-anchor="start">IN2</text>
+<path d="M550 276 H688" fill="none" stroke="#227384" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="529" y="320" fill="#bb571e" font-size="17" font-weight="700" text-anchor="end">D10</text>
+<text x="706" y="320" fill="#bb571e" font-size="17" font-weight="700" text-anchor="start">ENB</text>
+<path d="M550 314 H688" fill="none" stroke="#bb571e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="618" y="305" fill="#bb571e" font-size="13" font-weight="700" text-anchor="middle">PWM</text>
+<text x="529" y="358" fill="#bb571e" font-size="17" font-weight="700" text-anchor="end">D6</text>
+<text x="706" y="358" fill="#bb571e" font-size="17" font-weight="700" text-anchor="start">IN3</text>
+<path d="M550 352 H688" fill="none" stroke="#bb571e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="529" y="396" fill="#bb571e" font-size="17" font-weight="700" text-anchor="end">D7</text>
+<text x="706" y="396" fill="#bb571e" font-size="17" font-weight="700" text-anchor="start">IN4</text>
+<path d="M550 390 H688" fill="none" stroke="#bb571e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="883" y="206" fill="#227384" font-size="15" font-weight="700" text-anchor="end">OUT1 / 2</text>
+<path d="M900 216 H950 M950 189 V243 M950 189 H980 M950 243 H980" fill="none" stroke="#227384" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="980" y="168" width="167" height="42" rx="10" fill="#e0eff0" stroke="none" stroke-width="1.5"/>
+<text x="1063" y="195" fill="#227384" font-size="17" font-weight="700" text-anchor="middle">Left front</text>
+<rect x="980" y="222" width="167" height="42" rx="10" fill="#e0eff0" stroke="none" stroke-width="1.5"/>
+<text x="1063" y="249" fill="#227384" font-size="17" font-weight="700" text-anchor="middle">Left rear</text>
+<text x="883" y="328" fill="#bb571e" font-size="15" font-weight="700" text-anchor="end">OUT3 / 4</text>
+<path d="M900 338 H950 M950 311 V365 M950 311 H980 M950 365 H980" fill="none" stroke="#bb571e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="980" y="290" width="167" height="42" rx="10" fill="#f9e5d7" stroke="none" stroke-width="1.5"/>
+<text x="1063" y="317" fill="#bb571e" font-size="17" font-weight="700" text-anchor="middle">Right front</text>
+<rect x="980" y="344" width="167" height="42" rx="10" fill="#f9e5d7" stroke="none" stroke-width="1.5"/>
+<text x="1063" y="371" fill="#bb571e" font-size="17" font-weight="700" text-anchor="middle">Right rear</text>
+<text x="32" y="310" fill="#162d3e" font-size="17" font-weight="700" text-anchor="start">Radio link</text>
+<text x="32" y="336" fill="#162d3e" font-size="16" font-weight="400" text-anchor="start">9600 baud · 8N1</text>
+<text x="32" y="359" fill="#162d3e" font-size="16" font-weight="400" text-anchor="start">Match the module</text>
+<text x="32" y="382" fill="#162d3e" font-size="16" font-weight="400" text-anchor="start">data-mode rate.</text>
+<text x="32" y="461" fill="#346374" font-size="15" font-weight="700" text-anchor="start">POWER DISTRIBUTION</text>
+<rect x="32" y="481" width="210" height="86" rx="10" fill="#19374b" stroke="none" stroke-width="1.5"/>
+<text x="137" y="517" fill="#ffffff" font-size="19" font-weight="700" text-anchor="middle">Battery pack</text>
+<text x="137" y="543" fill="#d4e5ee" font-size="16" font-weight="400" text-anchor="middle">Fuse + cutoff</text>
+<path d="M242 524 H275 V501 H312 M275 524 V566 H312" fill="none" stroke="#566c77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="312" y="476" width="295" height="50" rx="10" fill="#dce6eb" stroke="none" stroke-width="1.5"/>
+<text x="460" y="507" fill="#162d3e" font-size="17" font-weight="700" text-anchor="middle">Regulated logic supplies</text>
+<rect x="312" y="540" width="295" height="50" rx="10" fill="#dce6eb" stroke="none" stroke-width="1.5"/>
+<text x="460" y="571" fill="#162d3e" font-size="17" font-weight="700" text-anchor="middle">Motor supply</text>
+<path d="M607 501 H665 M607 566 H665" fill="none" stroke="#566c77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="684" y="507" fill="#162d3e" font-size="17" font-weight="400" text-anchor="start">Nano · radio · bridge logic at rated voltages</text>
+<text x="684" y="571" fill="#162d3e" font-size="17" font-weight="400" text-anchor="start">Bridge VS terminal only</text>
+<text x="32" y="624" fill="#162d3e" font-size="16" font-weight="400" text-anchor="start">Join logic and power grounds. Each motor branch represents a wire pair. Motors on the same side share a channel.</text>
+<text x="32" y="650" fill="#162d3e" font-size="16" font-weight="400" text-anchor="start">Remove ENA / ENB jumpers for PWM. Add a 10 kΩ pull-down on each enable. Check the separate regulator jumper.</text>
+</g></svg>

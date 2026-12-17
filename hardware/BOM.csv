@@ -1,0 +1,13 @@
+Item,Qty,Role,Selection status
+Classic Arduino Nano,1,Vehicle controller,Nano confirmed and 5 V ATmega328P assumed
+HC-05 or HC-06 breakout,1,Bluetooth Classic serial receiver,Confirm board supply and data baud
+L298N module,1,Two H-bridges with external protection diodes,Driver family confirmed
+Brushed geared DC motor,4,One per wheel in two parallel pairs,Reference topology and motor ratings unverified
+Four-wheel suspension chassis,1,Mechanical platform,Confirm travel and mounting dimensions
+Wheels,4,Matched rolling diameter,Measure diameter before adapting the CAD
+Battery pack,1,Traction supply,Select from measured load and motor rating
+Regulated logic supply,1,Controller and radio,Match all voltage ratings and avoid USB backfeed
+Fuse and accessible disconnect,1 set,Battery protection and isolation,Size to wiring and measured current
+10 kohm resistor,2,ENA and ENB pull-downs,Reference addition
+Connectors and harness,1 set,Strain-relieved wiring,Select from peak current and travel
+Deck and straps,1 + 2,Optional printed fit prototypes,Check actual frame before printing
